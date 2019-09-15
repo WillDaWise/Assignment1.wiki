@@ -18,3 +18,11 @@ Teachers will also be able to see patterns in their class and students as well. 
 ### Tools and Technologies
 The tools and technologies that this system and the computers will use are AI and general computer hardware. The AI will need to be able to recognise certain features in responses given a marking scheme, and give the students a mark for their response. There will also be general computer hardware needed, such as keyboards, mice, and writing pads. The computers will need to be especially designed to be efficient and cheap, to make them useful and affordable. There will also need to be a server where all of the marking takes place, and this will use lots of hardware. 
 
+
+### Skills Required
+The skills required for a project like this are numerous. The project would need people from software engineers, teachers, and hardware designers. Lots of software engineers and people who deal with AI would be needed to create the software to mark the exams. These people would also need to collaborate with teachers to make sure that their software would do the right things. More skills are needed to design the computer so that it could be affordable and simple. It would be reasonably feasible to find the people with these skills as the project is planned to be large scale, the government could help in finding the necessary skills. 
+
+
+### Outcome
+The outcome of this project if it was to work would be that people all over Australia and even the world would be able to have better access to education. Teachers would be given back hours of their weeks so they can teach their students better. The original problem of time and inaccuracy would be fixed by this product, and it would be revolutionary in education. The impact of this product on the world would be amazing, teachers and students would be better prepared, and the learning would be enriched. It would also save lots of money, due to the work hours being reduced for teachers. 
+
